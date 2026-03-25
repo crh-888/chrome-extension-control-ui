@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw Control</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🦀 OpenClaw Control</h1>
+      <p class="subtitle">控制面板</p>
+    </header>
+
+    <main>
+      <div class="status-card">
+        <div class="status-indicator" id="statusIndicator"></div>
+        <div class="status-info">
+          <span class="status-label">状态</span>
+          <span class="status-text" id="statusText">检测中...</span>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h2>设置</h2>
+        <div class="setting-item">
+          <label for="serverUrl">服务器地址</label>
+          <input type="text" id="serverUrl" placeholder="http://localhost:8080">
+        </div>
+        <div class="setting-item">
+          <label for="apiKey">API Key</label>
+          <input type="password" id="apiKey" placeholder="输入 API Key">
+        </div>
+        <button id="saveBtn" class="btn-primary">保存设置</button>
+      </div>
+
+      <div class="actions-section">
+        <h2>快捷操作</h2>
+        <div class="action-buttons">
+          <button id="refreshBtn" class="btn-action">🔄 刷新状态</button>
+          <button id="openDashboard" class="btn-action">📊 打开面板</button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <a href="https://github.com/crh-888/chrome-extension-control-ui" target="_blank">
+        GitHub
+      </a>
+      <span class="version">v1.0.0</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
